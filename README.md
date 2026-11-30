@@ -21,8 +21,3 @@
 
 <!-- 
 <img alt="languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yunus-tuncbilek&theme=transparent&exclude=jupyter%20Notebook,html,css"> -->
-
-<!-- Jokes: https://github.com/ABSphreak/readme-jokes -->
-<h2 align="left"><img src="assets/party_blob.gif" width="35"> Dad Joke</h2>
-
-<img alt="jokes" width=90% src="https://readme-jokes.vercel.app/api?bgColor=%23073b4c&textColor=%2306d6a0&aColor=%2306d6a0&borderColor=%2306d6a0" />
