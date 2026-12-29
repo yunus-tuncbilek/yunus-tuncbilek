@@ -12,7 +12,7 @@
 
 <h2 align="left"><img src="assets/github.gif" width="35"> Contributions to Open Source Software </h2>
 
-### [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ⭐ 116k
+<!-- ### [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ⭐ 116k -->
 
 - [`ce97a19`](https://github.com/JuliusBrussee/caveman/commit/ce97a19d241a0908fde4d45e8d80736f29f1abc3) feat(evals): measure per-turn reminder, old vs new
 - [`43bbefc`](https://github.com/JuliusBrussee/caveman/commit/43bbefc2c2c77f2efbb53f12958ef49a8ea31a12) fix(hooks): per-turn reminder limit answer scope, not only wording
